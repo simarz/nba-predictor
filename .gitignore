@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (we'll commit small files only)
+data/raw/
+*.csv
+!data/sample.csv
+
+# Models (often large)
+models/*.pkl
+models/*.joblib
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
